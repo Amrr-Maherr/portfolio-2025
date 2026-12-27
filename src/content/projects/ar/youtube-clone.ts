@@ -13,6 +13,10 @@ export default {
   tags: ["react", "typescript", "vite", "tailwind", "tanstack", "redux", "axios"],
   videoBorder: true,
   live: "https://youtube-stream-app.netlify.app",
+  links: [
+    { label: "Netlify", href: "https://youtube-stream-app.netlify.app" },
+    { label: "Vercel", href: "https://youtube-omega-gilt-35.vercel.app" },
+  ],
   source: "https://github.com/Amrr-Maherr/Youtube",
   description:
     "تطبيق لتصفح الفيديو مبني باستخدام React وTypeScript، يضم نتائج البحث وصفحات القنوات وتفاصيل الفيديو ومقاطع ذات صلة. يستخدم TanStack Query لجلب البيانات وRedux Toolkit لإدارة حالة التطبيق، مع واجهة متجاوبة مبنية باستخدام Tailwind CSS.",

@@ -13,6 +13,10 @@ export default {
   tags: ["next", "typescript", "react", "tailwind", "shadcn", "axios", "firebase"],
   videoBorder: false,
   live: "https://imdb-stream-app.netlify.app",
+  links: [
+    { label: "Netlify", href: "https://imdb-stream-app.netlify.app" },
+    { label: "Vercel", href: "https://imdb-stream.vercel.app" },
+  ],
   source: "https://github.com/Amrr-Maherr/imdb-stream",
   description:
     "A bilingual English and Arabic movie and TV discovery app built with Next.js and TypeScript. It includes searchable catalogues, movie and person detail pages, Firebase sign-in, favourites and watchlists, and an AI recommendation assistant. Its Arabic interface supports right-to-left layouts.",

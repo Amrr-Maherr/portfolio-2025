@@ -9,6 +9,10 @@ export default {
   tags: ["react", "javascript", "vite", "bootstrap", "rtl"],
   videoBorder: false,
   live: "https://qafalah-alayman.netlify.app",
+  links: [
+    { label: "Netlify", href: "https://qafalah-alayman.netlify.app" },
+    { label: "Vercel", href: "https://qafalah-alayman.vercel.app" },
+  ],
   source: "https://github.com/Amrr-Maherr/qafalah-alayman",
   description:
     "موقع عربي لحجز العمرة والسفر مبني بـ React وVite: صفحة رئيسية مع قسم بطل، وحجز باقات العمرة، ونماذج حجز الليموزين والطيران، وفوتر مع اشتراك بالنشرة البريدية. واجهة RTL بالكامل.",

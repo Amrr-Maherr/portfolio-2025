@@ -34,7 +34,31 @@ watch(projectId, () => {
     </div>
     <p class="project-hero-description" v-html="content.description"></p>
     <div class="project-hero-buttons">
-      <Link v-if="content.live" :href="content.live" external class="project-hero-button" data-cursor="arrow-external">
+      <template v-if="content.links?.length">
+        <Link
+          v-for="link in content.links"
+          :key="link.href"
+          :href="link.href"
+          external
+          class="project-hero-button"
+          data-cursor="arrow-external"
+        >
+          <Button
+            renderAs="div"
+            :variant="link.label === 'Netlify' ? 'accent' : 'border'"
+            class="children-unclickable"
+            data-hoversound="hover"
+            >{{ link.label }}</Button
+          >
+        </Link>
+      </template>
+      <Link
+        v-else-if="content.live"
+        :href="content.live"
+        external
+        class="project-hero-button"
+        data-cursor="arrow-external"
+      >
         <Button renderAs="div" variant="accent" class="children-unclickable" data-hoversound="hover">{{
           t("live-view")
         }}</Button>

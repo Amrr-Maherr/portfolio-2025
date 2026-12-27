@@ -51,10 +51,20 @@ onMounted(loadPreviews);
         <ProjectComponent :type="component.type" :props="component.props" :index="index" />
       </div>
     </div>
-    <div v-if="content.live || content.source" class="grid project-content-source-grid">
+    <div v-if="content.live || content.links?.length || content.source" class="grid project-content-source-grid">
       <div class="project-content-source-links">
         <h3>{{ locale === 'ar' ? 'روابط المشروع' : 'Project links' }}</h3>
-        <a v-if="content.live" :href="content.live" target="_blank" rel="noopener noreferrer">{{ content.live }}</a>
+        <template v-if="content.links?.length">
+          <a
+            v-for="link in content.links"
+            :key="link.href"
+            :href="link.href"
+            target="_blank"
+            rel="noopener noreferrer"
+            >{{ link.label }} - {{ link.href }}</a
+          >
+        </template>
+        <a v-else-if="content.live" :href="content.live" target="_blank" rel="noopener noreferrer">{{ content.live }}</a>
         <a v-if="content.source && content.source !== content.live" :href="content.source" target="_blank" rel="noopener noreferrer">{{ content.source }}</a>
       </div>
     </div>

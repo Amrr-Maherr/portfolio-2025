@@ -7,6 +7,10 @@ export default {
   tags: ["react", "javascript", "bootstrap", "dashboard"],
   videoBorder: false,
   live: "https://products-dashboard-app.netlify.app",
+  links: [
+    { label: "Netlify", href: "https://products-dashboard-app.netlify.app" },
+    { label: "Vercel", href: "https://products-dashboard-five.vercel.app" },
+  ],
   description:
     "لوحة تحكم لإدارة المنتجات والتصنيفات: عرض القوائم مع بحث وترقيم صفحات، وتدفقات إنشاء وتعديل وحذف، باستخدام json-server وDummyJSON كمصادر بيانات.",
   components: [

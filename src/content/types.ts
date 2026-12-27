@@ -12,6 +12,7 @@ export interface ProjectContent {
   description?: string;
   videoBorder?: boolean;
   live?: string;
+  links?: { label: string; href: string }[];
   source?: string;
   components?: ProjectComponent[];
 }

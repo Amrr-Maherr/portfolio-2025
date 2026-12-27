@@ -8,6 +8,9 @@ export default {
   tags: ["next", "typescript", "react", "tailwind", "tanstack", "redux", "stripe", "pwa", "axios"],
   videoBorder: false,
   live: "https://github.com/Amrr-Maherr/netflix",
+  links: [
+    { label: "Vercel", href: "https://movies-app-pi-tawny.vercel.app" },
+  ],
   description:
     "منصة بث متكاملة مبنية مع Next.js SSR، تدمج أكثر من 12 نقطة اتصال من TMDb API للأفلام والمسلسلات وبيانات الممثلين.<br/><br/>تتميز بإدارة الحالة العالمية مع Redux Toolkit، وتخزين مؤقت لبيانات الخادم مع TanStack Query، وتدفق اشتراك متعدد الخطوات باستخدام Stripe Elements، ودعم PWA مع الوضع الداكن.",
   components: [

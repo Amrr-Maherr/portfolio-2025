@@ -78,6 +78,10 @@ export default {
 { type: "media", props: {type: "image",src: fresh0,alt: "بطاقات المنتجات الأكثر مبيعًا",caption: "بطاقات المنتجات الأكثر مبيعًا",natural:true} },
 { type: "media", props: {type: "image",src: fresh1,alt: "حملة المجموعة الشتوية",caption: "حملة المجموعة الشتوية",natural:true} }
 ],
-  "live": "https://nexton-ecommerce-app.netlify.app",
+  live: "https://nexton-ecommerce-app.netlify.app",
+  links: [
+    { label: "Netlify", href: "https://nexton-ecommerce-app.netlify.app" },
+    { label: "Vercel", href: "https://nexton-e-commerce.vercel.app" },
+  ],
   "source": "https://github.com/Amrr-Maherr/nexton-e-commerce"
 } as const satisfies ProjectContent;

@@ -13,6 +13,10 @@ export default {
   tags: ["react", "typescript", "vite", "tailwind", "tanstack", "zod", "framer", "swiper", "reacthookform"],
   videoBorder: false,
   live: "https://on-store-app.netlify.app",
+  links: [
+    { label: "Netlify", href: "https://on-store-app.netlify.app" },
+    { label: "Vercel", href: "https://on-pied.vercel.app" },
+  ],
   source: "https://github.com/Amrr-Maherr/On",
   description:
     "An athletic e-commerce front end built with React and TypeScript. It combines collection browsing, product filters, product detail pages, cart and wishlist interfaces, and sign-in forms in a dark-mode storefront.",
