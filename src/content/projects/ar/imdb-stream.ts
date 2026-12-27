@@ -12,7 +12,7 @@ export default {
   theme: "dark",
   tags: ["next", "typescript", "react", "tailwind", "shadcn", "axios", "firebase"],
   videoBorder: false,
-  live: "https://imdb-stream.vercel.app",
+  live: "https://imdb-stream-app.netlify.app",
   source: "https://github.com/Amrr-Maherr/imdb-stream",
   description:
     "تطبيق لاستكشاف الأفلام والمسلسلات بالعربية والإنجليزية مبني باستخدام Next.js وTypeScript. يتضمن كتالوجات قابلة للبحث وصفحات تفاصيل الأعمال والأشخاص وتسجيل دخول عبر Firebase وقوائم المفضلة والمشاهدة ومساعد توصيات ذكي، مع دعم تخطيط من اليمين إلى اليسار في الواجهة العربية.",

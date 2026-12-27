@@ -12,7 +12,7 @@ export default {
   theme: "dark",
   tags: ["react", "typescript", "vite", "tailwind", "tanstack", "zod", "framer", "swiper", "reacthookform"],
   videoBorder: false,
-  live: "https://on-pied.vercel.app",
+  live: "https://on-store-app.netlify.app",
   source: "https://github.com/Amrr-Maherr/On",
   description:
     "واجهة متجر للملابس والأحذية الرياضية مبنية باستخدام React وTypeScript. تجمع بين تصفح المجموعات وفلاتر المنتجات وصفحات التفاصيل وواجهات السلة والمفضلة ونماذج تسجيل الدخول، مع دعم الوضع الداكن.",

@@ -6,7 +6,7 @@ export default {
   theme: "light",
   tags: ["react", "javascript", "bootstrap"],
   videoBorder: false,
-  live: "https://products-dashboard-five.vercel.app/",
+  live: "https://products-dashboard-app.netlify.app",
   description:
     "A CRUD admin panel for managing products and categories: listing with search and pagination, plus create, edit and delete flows, using json-server and DummyJSON as data sources.",
   components: [

@@ -6,7 +6,7 @@ export default {
   theme: "light",
   tags: ["react", "javascript", "bootstrap", "dashboard"],
   videoBorder: false,
-  live: "https://products-dashboard-five.vercel.app/",
+  live: "https://products-dashboard-app.netlify.app",
   description:
     "لوحة تحكم لإدارة المنتجات والتصنيفات: عرض القوائم مع بحث وترقيم صفحات، وتدفقات إنشاء وتعديل وحذف، باستخدام json-server وDummyJSON كمصادر بيانات.",
   components: [

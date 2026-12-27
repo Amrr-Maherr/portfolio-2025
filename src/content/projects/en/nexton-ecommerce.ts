@@ -78,6 +78,6 @@ export default {
 { type: "media", props: {type: "image",src: fresh0,alt: "Best sellers product cards",caption: "Best sellers product cards",natural:true} },
 { type: "media", props: {type: "image",src: fresh1,alt: "Winter collection campaign",caption: "Winter collection campaign",natural:true} }
 ],
-  "live": "https://nexton-e-commerce.vercel.app/",
+  "live": "https://nexton-ecommerce-app.netlify.app",
   "source": "https://github.com/Amrr-Maherr/nexton-e-commerce"
 } as const satisfies ProjectContent;

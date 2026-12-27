@@ -8,7 +8,7 @@ export default {
   theme: "light",
   tags: ["react", "javascript", "vite", "bootstrap"],
   videoBorder: false,
-  live: "https://qafalah-alayman.vercel.app",
+  live: "https://qafalah-alayman.netlify.app",
   source: "https://github.com/Amrr-Maherr/qafalah-alayman",
   description:
     "An Arabic Umrah and travel booking website built with React and Vite: a landing page with hero section, Umrah package booking, limousine reservation and flight booking forms, and a newsletter footer. Fully RTL.",

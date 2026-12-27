@@ -10,7 +10,7 @@ export default {
   theme: "light",
   tags: ["react", "javascript", "redux", "bootstrap", "axios"],
   videoBorder: false,
-  live: "https://web-monster-e-commerce.vercel.app",
+  live: "https://webmonster-store.netlify.app",
   source: "https://github.com/Amrr-Maherr/WebMonster-e-commerce",
   description:
     "A full e-commerce store built with React 18 (Create React App): product catalog with search and filtering, product detail pages, login and account flows, plus about and contact pages, backed by a Node/Express REST API. Note: the hosted API is currently offline, so live product data may not load on the demo.",
