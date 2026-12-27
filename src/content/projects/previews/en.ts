@@ -49,9 +49,11 @@ import thumb_qafalah_alayman from "../../../assets/images/projects/thumbnails/qa
 import thumb_nectar from "../../../assets/images/projects/thumbnails/nectar.jpg";
 import thumb_legends from "../../../assets/images/projects/thumbnails/legends.jpg";
 import thumb_products_dashboard from "../../../assets/images/projects/thumbnails/products-dashboard.jpg";
+import thumb_ai_search_assistant from "../../../assets/images/projects/thumbnails/ai-search-assistant.jpg";
 import type { ProjectPreview } from "../../types";
 
 export default [
+{title:"AI Search Assistant - Zid Storefront Widgets",slug:"ai-search-assistant",thumbnail:thumb_ai_search_assistant,description:"AI shopping assistant widgets embedded in a Zid storefront"},
 {title:"Bab Sharqi - Oriental Sweets Online Store",slug:"bab-sharqi",thumbnail:thumb_bab_sharqi,description:"Oriental sweets online store"},
 {title:"Promate - Mobile and Computer Accessories Store",slug:"promate",thumbnail:thumb_promate,description:"Mobile and computer accessories store"},
 {title:"O Matcha - Matcha and Tea Accessories Online Store",slug:"o-matcha",thumbnail:thumb_o_matcha,description:"Matcha and tea accessories store"},

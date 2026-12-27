@@ -49,9 +49,11 @@ import thumb_qafalah_alayman from "../../../assets/images/projects/thumbnails/qa
 import thumb_nectar from "../../../assets/images/projects/thumbnails/nectar.jpg";
 import thumb_legends from "../../../assets/images/projects/thumbnails/legends.jpg";
 import thumb_products_dashboard from "../../../assets/images/projects/thumbnails/products-dashboard.jpg";
+import thumb_ai_search_assistant from "../../../assets/images/projects/thumbnails/ai-search-assistant.jpg";
 import type { ProjectPreview } from "../../types";
 
 export default [
+{title:"المساعد الذكي للبحث - ودجت متاجر زد",slug:"ai-search-assistant",thumbnail:thumb_ai_search_assistant,description:"مساعد تسوّق بالذكاء الاصطناعي يُضاف لأي ثيم زد"},
 {title:"باب شرقي - متجر حلويات شرقية أونلاين",slug:"bab-sharqi",thumbnail:thumb_bab_sharqi,description:"متجر حلويات شرقية أونلاين"},
 {title:"بروميت - متجر إكسسوارات الجوال والكمبيوتر",slug:"promate",thumbnail:thumb_promate,description:"متجر إكسسوارات الجوال والكمبيوتر"},
 {title:"أو ماتشا - متجر ماتشا وأدوات الشاي أونلاين",slug:"o-matcha",thumbnail:thumb_o_matcha,description:"متجر ماتشا وأدوات الشاي"},
